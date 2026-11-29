@@ -74,7 +74,7 @@
 ## 🚀 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#21](https://github.com/Mohammed-aymane-saber/CTF-2026/pull/21) in [Mohammed-aymane-saber/CTF-2026](https://github.com/Mohammed-aymane-saber/CTF-2026)
+1. 🎉 Merged PR [#1](https://github.com/Oumhella/pharmacy-Smart-Health-Nation-Microservices/pull/1) in [Oumhella/pharmacy-Smart-Health-Nation-Microservices](https://github.com/Oumhella/pharmacy-Smart-Health-Nation-Microservices)
 <!--END_SECTION:activity-->
 
 ---
