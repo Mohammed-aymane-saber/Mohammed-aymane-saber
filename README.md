@@ -74,7 +74,7 @@
 ## 🚀 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Oumhella/pharmacy-Smart-Health-Nation-Microservices/pull/1) in [Oumhella/pharmacy-Smart-Health-Nation-Microservices](https://github.com/Oumhella/pharmacy-Smart-Health-Nation-Microservices)
+1. 🎉 Merged PR [#1](https://github.com/zakariyaee/hotel_services/pull/1) in [zakariyaee/hotel_services](https://github.com/zakariyaee/hotel_services)
 <!--END_SECTION:activity-->
 
 ---
