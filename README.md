@@ -74,7 +74,7 @@
 ## 🚀 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/zakariyaee/hotel_services/pull/2) in [zakariyaee/hotel_services](https://github.com/zakariyaee/hotel_services)
+1. 🎉 Merged PR [#46](https://github.com/alaaaa-ae/Smart-Health-Nation-Microservices/pull/46) in [alaaaa-ae/Smart-Health-Nation-Microservices](https://github.com/alaaaa-ae/Smart-Health-Nation-Microservices)
 <!--END_SECTION:activity-->
 
 ---
